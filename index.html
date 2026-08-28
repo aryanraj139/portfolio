@@ -103,10 +103,30 @@
             margin-bottom: 20px;
         }
 
+        /* New wrapper for side-by-side layout */
+        .profile-header {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+            margin-bottom: 20px;
+        }
+
+        /* Updated profile photo (removed bottom margin, added flex-shrink, slightly resized) */
+        .profile-photo {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #38bdf8;
+            box-shadow: 0 8px 25px rgba(56, 189, 248, 0.15);
+            flex-shrink: 0;
+        }
+
+        /* Update your existing hero h1 to remove the bottom margin */
         .hero h1 {
             font-size: 4rem;
             line-height: 1.1;
-            margin-bottom: 20px;
+            margin-bottom: 0;
         }
 
         .hero h1 span {
@@ -259,6 +279,11 @@
         }
 
         @media(max-width:900px) {
+            .profile-header {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 15px;
+            }
 
             .hero-grid {
                 grid-template-columns: 1fr;
@@ -271,7 +296,6 @@
             nav ul {
                 display: none;
             }
-
         }
     </style>
 </head>
@@ -299,7 +323,10 @@
             <div>
                 <div class="badge">MS by Research • IIT Bombay</div>
 
-                <h1>Hi, I'm <span>Aryan Raj</span></h1>
+                <div class="profile-header">
+                    <img src="profile.jpg" alt="Profile Photo" class="profile-photo">
+                    <h1>Hi, I'm <span>Aryan Raj</span></h1>
+                </div>
 
                 <p>
                     Computer Science researcher and software engineer passionate about
@@ -318,11 +345,9 @@
 
             <div class="card hero-card">
                 <h3>Quick Facts</h3>
-
                 <p><strong>🎓 Current:</strong> MS by Research (CSE), IIT Bombay</p>
                 <p><strong>💼 Experience:</strong> Data Engineer at ZS Associates</p>
                 <p><strong>🌐 Interests:</strong> AI, Distributed Systems, Data Engineering, Quantum Computing</p>
-
             </div>
 
         </div>
