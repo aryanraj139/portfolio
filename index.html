@@ -1,509 +1,514 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Aryan Raj | Portfolio</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aryan Raj | Portfolio</title>
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
-<style>
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-}
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
 
-html{
-    scroll-behavior:smooth;
-}
+        html {
+            scroll-behavior: smooth;
+        }
 
-body{
-    font-family:'Inter',sans-serif;
-    background:#0b1120;
-    color:#f1f5f9;
-    line-height:1.7;
-}
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #0b1120;
+            color: #f1f5f9;
+            line-height: 1.7;
+        }
 
-a{
-    text-decoration:none;
-    color:inherit;
-}
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
 
-.container{
-    width:min(1100px,90%);
-    margin:auto;
-}
+        .container {
+            width: min(1100px, 90%);
+            margin: auto;
+        }
 
-nav{
-    position:fixed;
-    top:0;
-    left:0;
-    width:100%;
-    background:rgba(11,17,32,.75);
-    backdrop-filter:blur(10px);
-    z-index:1000;
-    border-bottom:1px solid rgba(255,255,255,.06);
-}
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(11, 17, 32, .75);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            border-bottom: 1px solid rgba(255, 255, 255, .06);
+        }
 
-.nav-content{
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    padding:18px 0;
-}
+        .nav-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 18px 0;
+        }
 
-.logo{
-    font-size:1.4rem;
-    font-weight:700;
-}
+        .logo {
+            font-size: 1.4rem;
+            font-weight: 700;
+        }
 
-.logo span{
-    color:#38bdf8;
-}
+        .logo span {
+            color: #38bdf8;
+        }
 
-nav ul{
-    display:flex;
-    list-style:none;
-    gap:30px;
-}
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
 
-nav li{
-    font-size:.95rem;
-    color:#cbd5e1;
-}
+        nav li {
+            font-size: .95rem;
+            color: #cbd5e1;
+        }
 
-nav li:hover{
-    color:white;
-}
+        nav li:hover {
+            color: white;
+        }
 
-.hero{
-    min-height:100vh;
-    display:flex;
-    align-items:center;
-}
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+        }
 
-.hero-grid{
-    display:grid;
-    grid-template-columns:1.3fr .7fr;
-    gap:60px;
-    align-items:center;
-}
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.3fr .7fr;
+            gap: 60px;
+            align-items: center;
+        }
 
-.badge{
-    display:inline-block;
-    padding:8px 16px;
-    border-radius:30px;
-    background:#16213b;
-    color:#7dd3fc;
-    font-size:.85rem;
-    margin-bottom:20px;
-}
+        .badge {
+            display: inline-block;
+            padding: 8px 16px;
+            border-radius: 30px;
+            background: #16213b;
+            color: #7dd3fc;
+            font-size: .85rem;
+            margin-bottom: 20px;
+        }
 
-.hero h1{
-    font-size:4rem;
-    line-height:1.1;
-    margin-bottom:20px;
-}
+        .hero h1 {
+            font-size: 4rem;
+            line-height: 1.1;
+            margin-bottom: 20px;
+        }
 
-.hero h1 span{
-    color:#38bdf8;
-}
+        .hero h1 span {
+            color: #38bdf8;
+        }
 
-.hero p{
-    color:#cbd5e1;
-    max-width:650px;
-    font-size:1.08rem;
-}
+        .hero p {
+            color: #cbd5e1;
+            max-width: 650px;
+            font-size: 1.08rem;
+        }
 
-.buttons{
-    margin-top:35px;
-    display:flex;
-    gap:18px;
-    flex-wrap:wrap;
-}
+        .buttons {
+            margin-top: 35px;
+            display: flex;
+            gap: 18px;
+            flex-wrap: wrap;
+        }
 
-.btn{
-    padding:14px 28px;
-    border-radius:10px;
-    transition:.3s;
-    font-weight:600;
-}
+        .btn {
+            padding: 14px 28px;
+            border-radius: 10px;
+            transition: .3s;
+            font-weight: 600;
+        }
 
-.primary{
-    background:#38bdf8;
-    color:#001018;
-}
+        .primary {
+            background: #38bdf8;
+            color: #001018;
+        }
 
-.primary:hover{
-    transform:translateY(-3px);
-}
+        .primary:hover {
+            transform: translateY(-3px);
+        }
 
-.secondary{
-    border:1px solid #334155;
-}
+        .secondary {
+            border: 1px solid #334155;
+        }
 
-.secondary:hover{
-    background:#16213b;
-}
+        .secondary:hover {
+            background: #16213b;
+        }
 
-.card{
-    background:#121b31;
-    border:1px solid rgba(255,255,255,.06);
-    border-radius:20px;
-    padding:30px;
-}
+        .card {
+            background: #121b31;
+            border: 1px solid rgba(255, 255, 255, .06);
+            border-radius: 20px;
+            padding: 30px;
+        }
 
-.hero-card h3{
-    color:#38bdf8;
-    margin-bottom:12px;
-}
+        .hero-card h3 {
+            color: #38bdf8;
+            margin-bottom: 12px;
+        }
 
-.hero-card p{
-    font-size:.95rem;
-}
+        .hero-card p {
+            font-size: .95rem;
+        }
 
-section{
-    padding:80px 0;
-}
+        section {
+            padding: 80px 0;
+        }
 
-.section-title{
-    font-size:2rem;
-    margin-bottom:35px;
-}
+        .section-title {
+            font-size: 2rem;
+            margin-bottom: 35px;
+        }
 
-.grid{
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
-    gap:25px;
-}
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
 
-.item h3{
-    margin-bottom:8px;
-}
+        .item h3 {
+            margin-bottom: 8px;
+        }
 
-.item p{
-    color:#cbd5e1;
-    font-size:.95rem;
-}
+        .item p {
+            color: #cbd5e1;
+            font-size: .95rem;
+        }
 
-.skills{
-    display:flex;
-    flex-wrap:wrap;
-    gap:12px;
-}
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
 
-.skill{
-    padding:10px 18px;
-    border-radius:40px;
-    background:#16213b;
-    color:#7dd3fc;
-    font-size:.92rem;
-}
+        .skill {
+            padding: 10px 18px;
+            border-radius: 40px;
+            background: #16213b;
+            color: #7dd3fc;
+            font-size: .92rem;
+        }
 
-.timeline{
-    border-left:2px solid #38bdf8;
-    padding-left:25px;
-}
+        .timeline {
+            border-left: 2px solid #38bdf8;
+            padding-left: 25px;
+        }
 
-.timeline-item{
-    margin-bottom:40px;
-    position:relative;
-}
+        .timeline-item {
+            margin-bottom: 40px;
+            position: relative;
+        }
 
-.timeline-item::before{
-    content:"";
-    position:absolute;
-    width:14px;
-    height:14px;
-    background:#38bdf8;
-    border-radius:50%;
-    left:-33px;
-    top:5px;
-}
+        .timeline-item::before {
+            content: "";
+            position: absolute;
+            width: 14px;
+            height: 14px;
+            background: #38bdf8;
+            border-radius: 50%;
+            left: -33px;
+            top: 5px;
+        }
 
-.timeline small{
-    color:#7dd3fc;
-}
+        .timeline small {
+            color: #7dd3fc;
+        }
 
-footer{
-    text-align:center;
-    padding:50px 0;
-    color:#94a3b8;
-    border-top:1px solid rgba(255,255,255,.06);
-}
+        footer {
+            text-align: center;
+            padding: 50px 0;
+            color: #94a3b8;
+            border-top: 1px solid rgba(255, 255, 255, .06);
+        }
 
-.socials{
-    margin-top:25px;
-    display:flex;
-    gap:18px;
-    flex-wrap:wrap;
-}
+        .socials {
+            margin-top: 25px;
+            display: flex;
+            gap: 18px;
+            flex-wrap: wrap;
+        }
 
-.socials a{
-    color:#38bdf8;
-}
+        .socials a {
+            color: #38bdf8;
+        }
 
-.fade{
-    opacity:0;
-    transform:translateY(30px);
-    transition:.8s;
-}
+        .fade {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: .8s;
+        }
 
-.fade.show{
-    opacity:1;
-    transform:none;
-}
+        .fade.show {
+            opacity: 1;
+            transform: none;
+        }
 
-@media(max-width:900px){
+        @media(max-width:900px) {
 
-.hero-grid{
-grid-template-columns:1fr;
-}
+            .hero-grid {
+                grid-template-columns: 1fr;
+            }
 
-.hero h1{
-font-size:2.8rem;
-}
+            .hero h1 {
+                font-size: 2.8rem;
+            }
 
-nav ul{
-display:none;
-}
+            nav ul {
+                display: none;
+            }
 
-}
-</style>
+        }
+    </style>
 </head>
 
 <body>
 
-<nav>
-<div class="container nav-content">
-<div class="logo">Aryan<span>Raj</span></div>
+    <nav>
+        <div class="container nav-content">
+            <div class="logo">Aryan<span>Raj</span></div>
 
-<ul>
-<li><a href="#about">About</a></li>
-<li><a href="#experience">Experience</a></li>
-<li><a href="#projects">Projects</a></li>
-<li><a href="#skills">Skills</a></li>
-<li><a href="#contact">Contact</a></li>
-</ul>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
 
-</div>
-</nav>
+        </div>
+    </nav>
 
-<section class="hero">
-<div class="container hero-grid">
+    <section class="hero">
+        <div class="container hero-grid">
 
-<div>
-<div class="badge">MS by Research • IIT Bombay</div>
+            <div>
+                <div class="badge">MS by Research • IIT Bombay</div>
 
-<h1>Hi, I'm <span>Aryan Raj</span></h1>
+                <h1>Hi, I'm <span>Aryan Raj</span></h1>
 
-<p>
-Computer Science researcher and software engineer passionate about
-distributed systems, data engineering, machine learning and quantum computing.
-Currently pursuing an <strong>MS by Research in Computer Science & Engineering at IIT Bombay</strong>.
-I enjoy building scalable software, solving complex problems and exploring cutting-edge technologies.
-</p>
+                <p>
+                    Computer Science researcher and software engineer passionate about
+                    distributed systems, data engineering, machine learning and quantum computing.
+                    Currently pursuing an <strong>MS by Research in Computer Science & Engineering at IIT
+                        Bombay</strong>.
+                    I enjoy building scalable software, solving complex problems and exploring cutting-edge
+                    technologies.
+                </p>
 
-<div class="buttons">
-<a href="#projects" class="btn primary">View Projects</a>
-<a href="#contact" class="btn secondary">Get In Touch</a>
-</div>
-</div>
+                <div class="buttons">
+                    <a href="#projects" class="btn primary">View Projects</a>
+                    <a href="#contact" class="btn secondary">Get In Touch</a>
+                </div>
+            </div>
 
-<div class="card hero-card">
-<h3>Quick Facts</h3>
+            <div class="card hero-card">
+                <h3>Quick Facts</h3>
 
-<p><strong>🎓 Current:</strong> MS by Research (CSE), IIT Bombay</p>
-<p><strong>💼 Experience:</strong> Data Engineer at ZS Associates</p>
-<p><strong>🌐 Interests:</strong> AI, Distributed Systems, Data Engineering, Quantum Computing</p>
-<p><strong>🏆 Achievement:</strong> Gold Medal - CodeWars Coding Competition</p>
+                <p><strong>🎓 Current:</strong> MS by Research (CSE), IIT Bombay</p>
+                <p><strong>💼 Experience:</strong> Data Engineer at ZS Associates</p>
+                <p><strong>🌐 Interests:</strong> AI, Distributed Systems, Data Engineering, Quantum Computing</p>
 
-</div>
+            </div>
 
-</div>
-</section>
+        </div>
+    </section>
 
-<section id="about" class="fade">
-<div class="container">
+    <section id="about" class="fade">
+        <div class="container">
 
-<h2 class="section-title">About Me</h2>
+            <h2 class="section-title">About Me</h2>
 
-<div class="card">
+            <div class="card">
 
-<p>
-I'm a software engineer with industry experience in building data platforms and
-full-stack applications. My work has ranged from modernizing enterprise data
-pipelines to developing scalable web applications with cloud technologies.
+                <p>
+                    I'm a software engineer with industry experience in building data platforms and
+                    full-stack applications. My work has ranged from modernizing enterprise data
+                    pipelines to developing scalable web applications with cloud technologies.
 
-Currently, I'm pursuing an MS by Research in Computer Science & Engineering at IIT Bombay,
-where I'm deepening my interests in systems, AI and advanced computing.
-</p>
+                    Currently, I'm pursuing an MS by Research in Computer Science & Engineering at IIT Bombay,
+                    where I'm deepening my interests in systems, AI and advanced computing.
+                </p>
 
-</div>
+            </div>
 
-</div>
-</section>
+        </div>
+    </section>
 
-<section id="experience" class="fade">
+    <section id="experience" class="fade">
 
-<div class="container">
+        <div class="container">
 
-<h2 class="section-title">Experience</h2>
+            <h2 class="section-title">Experience</h2>
 
-<div class="timeline">
+            <div class="timeline">
 
-<div class="timeline-item">
-<small>Jan 2024 - Present</small>
-<h3>Data Engineer Associate • ZS Associates</h3>
+                <div class="timeline-item">
+                    <small>Jan 2024 - Present</small>
+                    <h3>Data Engineer Associate • ZS Associates</h3>
 
-<p>
-Developed large-scale PySpark pipelines, generated commercial insights from healthcare datasets,
-migrated legacy workflows into modern frameworks and improved operational efficiency for Johnson & Johnson.
-</p>
+                    <p>
+                        Developed large-scale PySpark pipelines, generated commercial insights from healthcare datasets,
+                        migrated legacy workflows into modern frameworks and improved operational efficiency for Johnson
+                        & Johnson.
+                    </p>
 
-</div>
+                </div>
 
-<div class="timeline-item">
-<small>Mar 2023 - Dec 2023</small>
+                <div class="timeline-item">
+                    <small>Mar 2023 - Dec 2023</small>
 
-<h3>Full Stack Developer Intern • Yummjoy Ventures</h3>
+                    <h3>Full Stack Developer Intern • Yummjoy Ventures</h3>
 
-<p>
-Built new features for an Angular & Firebase platform,
-integrated Razorpay payments, WhatsApp APIs and maintained production codebases.
-</p>
+                    <p>
+                        Built new features for an Angular & Firebase platform,
+                        integrated Razorpay payments, WhatsApp APIs and maintained production codebases.
+                    </p>
 
-</div>
+                </div>
 
-</div>
+            </div>
 
-</div>
+        </div>
 
-</section>
+    </section>
 
-<section id="projects" class="fade">
+    <section id="projects" class="fade">
 
-<div class="container">
+        <div class="container">
 
-<h2 class="section-title">Projects</h2>
+            <h2 class="section-title">Projects</h2>
 
-<div class="grid">
+            <div class="grid">
 
-<div class="card item">
-<h3>Quantum Key Distribution</h3>
+                <div class="card item">
+                    <h3>Quantum Key Distribution</h3>
 
-<p>
-Comparative study of BB84, E91 and B92 protocols using IBM Qiskit.
-Analyzed practical implementation challenges and post-quantum security.
-</p>
+                    <p>
+                        Comparative study of BB84, E91 and B92 protocols using IBM Qiskit.
+                        Analyzed practical implementation challenges and post-quantum security.
+                    </p>
 
-</div>
+                </div>
 
-<div class="card item">
-<h3>Quantum Portfolio Optimization</h3>
+                <div class="card item">
+                    <h3>Quantum Portfolio Optimization</h3>
 
-<p>
-Implemented portfolio optimization using Quantum Approximate Optimization Algorithm (QAOA),
-benchmarked against classical optimization models and presented the work at a national conference.
-</p>
+                    <p>
+                        Implemented portfolio optimization using Quantum Approximate Optimization Algorithm (QAOA),
+                        benchmarked against classical optimization models and presented the work at a national
+                        conference.
+                    </p>
 
-</div>
+                </div>
 
-</div>
+            </div>
 
-</div>
+        </div>
 
-</section>
+    </section>
 
-<section id="skills" class="fade">
+    <section id="skills" class="fade">
 
-<div class="container">
+        <div class="container">
 
-<h2 class="section-title">Skills</h2>
+            <h2 class="section-title">Skills</h2>
 
-<div class="skills">
+            <div class="skills">
 
-<div class="skill">Python</div>
-<div class="skill">C++</div>
-<div class="skill">Java</div>
-<div class="skill">JavaScript</div>
-<div class="skill">TypeScript</div>
-<div class="skill">PySpark</div>
-<div class="skill">SQL</div>
-<div class="skill">Docker</div>
-<div class="skill">Kubernetes</div>
-<div class="skill">AWS</div>
-<div class="skill">Linux</div>
-<div class="skill">Git</div>
-<div class="skill">IBM Qiskit</div>
-<div class="skill">React</div>
-<div class="skill">Angular</div>
-<div class="skill">Node.js</div>
-<div class="skill">Firebase</div>
+                <div class="skill">Python</div>
+                <div class="skill">C++</div>
+                <div class="skill">Java</div>
+                <div class="skill">JavaScript</div>
+                <div class="skill">TypeScript</div>
+                <div class="skill">PySpark</div>
+                <div class="skill">SQL</div>
+                <div class="skill">Docker</div>
+                <div class="skill">Kubernetes</div>
+                <div class="skill">AWS</div>
+                <div class="skill">Linux</div>
+                <div class="skill">Git</div>
+                <div class="skill">IBM Qiskit</div>
+                <div class="skill">React</div>
+                <div class="skill">Angular</div>
+                <div class="skill">Node.js</div>
+                <div class="skill">Firebase</div>
 
-</div>
+            </div>
 
-</div>
+        </div>
 
-</section>
+    </section>
 
-<section id="contact" class="fade">
+    <section id="contact" class="fade">
 
-<div class="container">
+        <div class="container">
 
-<h2 class="section-title">Let's Connect</h2>
+            <h2 class="section-title">Let's Connect</h2>
 
-<div class="card">
+            <div class="card">
 
-<p>
-I'm always interested in discussing research, software engineering,
-data engineering or exciting collaborations.
-</p>
+                <p>
+                    I'm always interested in discussing research, software engineering,
+                    data engineering or exciting collaborations.
+                </p>
 
-<div class="socials">
+                <div class="socials">
 
-<a href="mailto:aaryanraj.115@gmail.com">Email</a>
-<a href="#">LinkedIn</a>
-<a href="#">GitHub</a>
+                    <a href="mailto:aaryanraj.115@gmail.com">Email</a>
+                    <a href="https://linkedin.com/in/dev-aryan">LinkedIn</a>
+                    <a href="https://github.com/ar7775">GitHub</a>
 
-</div>
+                </div>
 
-</div>
+            </div>
 
-</div>
+        </div>
 
-</section>
+    </section>
 
-<footer>
+    <footer>
 
-<div class="container">
-© 2026 Aryan Raj • Built with HTML, CSS & JavaScript
-</div>
+        <div class="container">
+            © 2026 Aryan Raj • Built with HTML, CSS & JavaScript
+        </div>
 
-</footer>
+    </footer>
 
-<script>
+    <script>
 
-const observer=new IntersectionObserver((entries)=>{
+        const observer = new IntersectionObserver((entries) => {
 
-entries.forEach(entry=>{
+            entries.forEach(entry => {
 
-if(entry.isIntersecting){
+                if (entry.isIntersecting) {
 
-entry.target.classList.add("show");
+                    entry.target.classList.add("show");
 
-}
+                }
 
-});
+            });
 
-},{threshold:.15});
+        }, { threshold: .15 });
 
-document.querySelectorAll(".fade").forEach(el=>observer.observe(el));
+        document.querySelectorAll(".fade").forEach(el => observer.observe(el));
 
-</script>
+    </script>
 
 </body>
+
 </html>
